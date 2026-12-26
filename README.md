@@ -1,10 +1,8 @@
+Drop a Peer to Peer File System with lots of things need to improve.
 # Setup
 
 ## Install
-
-Download the archive for your system from the [releases page](https://github.com/tech-dipesh/drop/releases), unpack it and put `drop` (`drop.exe` on Windows) somewhere on your PATH.
-
-Or with Go 1.22 or newer:
+We can download a archive for the system from our release page and unpack it from the: [releases page](https://github.com/tech-dipesh/drop/releases)
 
 ```bash
 go install github.com/tech-dipesh/drop@latest
@@ -85,3 +83,6 @@ Push a version tag and GitHub Actions builds and publishes every binary:
 git tag v0.1.0
 git push origin v0.1.0
 ```
+
+
+# Thanks.
